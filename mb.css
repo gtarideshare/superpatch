@@ -141,3 +141,9 @@ body .hero a:not(.btn),body header a:not(.btn),body footer a:not(.btn){color:#A7
 body .hero .card a:not(.btn),body .hero .warn a:not(.btn){color:#0B6B4F!important}
 html,body{overflow-x:clip!important;overflow-y:visible!important;height:auto!important;position:static!important}
 img{max-width:100%!important;height:auto}
+
+/* guidelink-fix: second green button is a.guidelink inside .actions; body a:not(.btn) outranked .actions a */
+body .actions a.guidelink,body .actions a,body .card .actions a.guidelink{color:#fff!important;background:#0E7C5B!important}
+
+/* green-filled-white-final */
+html body .actions a,html body a.btn,html body .btn,html body button.btn,html body .copybtn{color:#ffffff!important}
